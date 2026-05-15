@@ -5,6 +5,10 @@
   "author": "iniestarchen",
   "license": "Apache-2.0",
   "description": "Generate truly random bits using quantum superposition and measurement.",
+  "owner": "openqc",
+  "scope": "catalog",
+  "access": "open",
+  "implementation_mode": "catalog_synced",
   "industries": [
     "cryptography"
   ],
@@ -20,9 +24,10 @@
     "random",
     "measurement"
   ],
-  "access": "open",
-  "source": "official",
   "metadata": {
     "year_introduced": 2000
-  }
+  },
+  "circuit_qasm_path": "circuit.qasm",
+  "template_path": "template.py",
+  "status": "available"
 }
